@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Rose Day, My Love!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #ffe6f2; /* Light pink background */
+            color: #d63384; /* Rose color */
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .slideshow-container {
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .slide {
+            display: none;
+            width: 100%;
+        }
+        .slide img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .active {
+            display: block;
+        }
+        .message {
+            margin-top: 20px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy Rose Day, My Love! 🌹</h1>
+    <div class="slideshow-container">
+        <div class="slide active">
+            <img src="pic1.jpg" alt="Cute Pic 1">
+        </div>
+        <div class="slide">
+            <img src="pic2.jpg" alt="Cute Pic 2">
+        </div>
+        <div class="slide">
+            <img src="pic3.jpg" alt="Cute Pic 3">
+        </div>
+    </div>
+    <p class="message">Roses are red, violets are blue, i never knew how much i'd fall for you, and I love you! 💕</p>
+
+    <script>
+        let slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+
+        function showNextSlide() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        setInterval(showNextSlide, 5000); // Change slide every 5 seconds
+    </script>
+</body>
+</html>
